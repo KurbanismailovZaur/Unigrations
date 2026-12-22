@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.tgz
+.DS_Store

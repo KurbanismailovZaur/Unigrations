@@ -1,0 +1,30 @@
+{
+  "name": "com.codomaster.unigrations",
+  "displayName": "Unigrations",
+  "version": "1.0.0",
+  "unity": "6000.7",
+  "description": "Versioned JSON saves for Unity. Generate direct migration calls at compile time and use System.Text.Json metadata for AOT serialization.",
+  "category": "Serialization",
+  "license": "MIT",
+  "documentationUrl": "https://mashabela.notion.site/Unigrations-43eb35befbee80da8620e77055feb0e9",
+  "changelogUrl": "https://github.com/KurbanismailovZaur/Unigrations/blob/v1.0.0/CHANGELOG.md",
+  "licensesUrl": "https://github.com/KurbanismailovZaur/Unigrations/blob/v1.0.0/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KurbanismailovZaur/Unigrations.git"
+  },
+  "author": {
+    "name": "Codomaster",
+    "url": "https://github.com/KurbanismailovZaur"
+  },
+  "keywords": [
+    "unity",
+    "json",
+    "migration",
+    "save",
+    "serialization",
+    "source-generator",
+    "il2cpp"
+  ],
+  "dependencies": {}
+}

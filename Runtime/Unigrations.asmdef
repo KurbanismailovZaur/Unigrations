@@ -1,0 +1,7 @@
+{
+    "name": "Unigrations",
+    "rootNamespace": "Unigrations",
+    "overrideReferences": true,
+    "autoReferenced": true,
+    "noEngineReferences": true
+}
